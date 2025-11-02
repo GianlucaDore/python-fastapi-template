@@ -14,14 +14,16 @@ Questo progetto utilizza **pyenv** per gestire la versione di Python e **pipenv*
 
 ---
 
-## 📂 Struttura chiave del progetto
+## 📂 Struttura del progetto
 
 - `.python-version` → contiene la versione Python richiesta (es. `3.11.7`)
 - `Pipfile` → definisce le dipendenze del progetto
 - `Pipfile.lock` → blocca le versioni delle dipendenze
+- `.env.example` → fornisce un esempio di come l'env file dovrebbe essere popolato
 
 ---
-# Setup pyenv
+
+# ⚙️ Setup progetto
 
 Visualizza la versione python richiesta dal progetto:
 ```
@@ -41,8 +43,6 @@ Verifica che la versione installata sia corretta:
 ```
 python -V
 ```
-
-# Setup pipenv
 
 Crea il virtualenv usando il Python di pyenv:
 
